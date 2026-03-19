@@ -79,3 +79,6 @@ showdown_ladder_vs.py
 timeout_llm_player.py
 
 battle_log_old
+
+narrator_audio/
+.claude/

@@ -41,7 +41,7 @@ dependencies = [
     "wandb",
     "evaluate",
     "datasets",
-    "bitsandbytes",
+    "bitsandbytes; sys_platform != 'darwin'",
     
     # LLM API clients
     "openai",
